@@ -1,0 +1,1378 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap');
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    -webkit-tap-highlight-color:transparent;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+        180deg,
+        #FFF8B8 0%,
+        #FFE86A 25%,
+        #FFD92F 55%,
+        #FFC928 80%,
+        #F4B400 100%
+    );
+
+    background-attachment:fixed;
+}
+/* ==========================================
+   BACKGROUND BLUR
+========================================== */
+
+.bg-blur{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    opacity:.55;
+
+    z-index:0;
+
+}
+
+.bg1{
+
+    width:320px;
+    height:320px;
+
+    background:#ffffff;
+
+    top:-80px;
+    left:-80px;
+
+}
+
+.bg2{
+
+    width:260px;
+    height:260px;
+
+    background:#FFD83D;
+
+    bottom:-80px;
+    right:-80px;
+
+}
+
+/* ==========================================
+   PAGE
+========================================== */
+
+.page{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:30px;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(35px);
+
+    transition:.6s ease;
+
+    z-index:5;
+
+}
+
+.page.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+/* ==========================================
+   LOTSO IMAGE
+========================================== */
+
+.lotso{
+
+    width:220px;
+
+    max-width:90%;
+
+    margin-bottom:25px;
+
+    filter:
+
+    drop-shadow(0 12px 25px rgba(0,0,0,.22));
+
+    transition:.4s;
+
+}
+
+.lotso:hover{
+
+    transform:scale(1.04);
+
+}
+
+.lotso-big{
+    width:170px;
+    max-width:70%;
+    margin-bottom:15px;
+}
+/* ==========================================
+   TITLE
+========================================== */
+
+h1{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:56px;
+
+    margin-bottom:15px;
+
+    text-shadow:
+
+    0 0 15px rgba(255,255,255,.45);
+
+}
+
+h2{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+    font-weight:700;
+
+}
+
+/* ==========================================
+   TEXT
+========================================== */
+
+p{
+
+    width:100%;
+
+    max-width:390px;
+
+    line-height:1.9;
+
+    font-size:16px;
+
+    color:#5A4300;
+
+    opacity:.96;
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+button{
+
+    margin-top:28px;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:15px 36px;
+
+    border-radius:18px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:#5A4300;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #FFD83D,
+    #F2B705);
+
+    box-shadow:
+
+    0 12px 30px rgba(244,180,0,.35);
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+
+    0 18px 35px rgba(244,180,0,.45);
+
+}
+
+button:active{
+
+    transform:scale(.95);
+
+}
+
+/* ==========================================
+   BUTTON GROUP
+========================================== */
+
+.btn-group{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+/* ==========================================
+   GLASS CARD
+========================================== */
+
+.welcome{
+    width:90%;
+    max-width:340px;
+
+    padding:24px;
+
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    height:auto;
+}
+
+/* ==========================================
+   LETTER
+========================================== */
+
+.letter{
+
+    max-height:72vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.letter-scroll{
+
+    flex:1;
+
+    overflow:auto;
+
+    padding-right:8px;
+
+    text-align:left;
+
+    line-height:2;
+
+}
+
+.letter-scroll::-webkit-scrollbar{
+
+    width:0;
+
+}
+
+.letter-scroll{
+
+    scrollbar-width:none;
+
+}
+
+/* ==========================================
+   HEART METER
+========================================== */
+
+.heart-meter{
+
+    width:320px;
+
+    max-width:90%;
+
+    margin-bottom:35px;
+
+}
+
+.meter-text{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+}
+
+.meter{
+
+    width:100%;
+
+    height:14px;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    background:
+
+    rgba(255,255,255,.25);
+
+}
+
+.meter-fill{
+
+    width:0%;
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:
+
+    linear-gradient(
+    90deg,
+    #FFE66D,
+    #F6C515);
+
+}
+
+.meter25{
+
+    width:25%;
+
+}
+
+.meter50{
+
+    width:50%;
+
+}
+
+.meter75{
+
+    width:75%;
+
+}
+
+.meter100{
+
+    width:100%;
+
+}
+
+/* ==========================================
+   FLOAT HEARTS CONTAINER
+========================================== */
+
+#floating-hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+    h1{
+
+        font-size:44px;
+
+    }
+
+    h2{
+
+        font-size:25px;
+
+    }
+
+    p{
+
+        font-size:15px;
+
+    }
+
+    .lotso{
+
+        width:180px;
+
+    }
+
+    .lotso-big{
+
+    width:140px;
+
+    height:auto;
+
+    margin-bottom:15px;
+
+    object-fit:contain;
+
+}
+
+    .welcome,
+    .letter{
+
+        padding:25px;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+}
+
+/* ==========================================
+   ENVELOPE 3D
+========================================== */
+
+.envelope-area{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:20px;
+}
+
+.envelope{
+    position:relative;
+    width:320px;
+    height:220px;
+    cursor:pointer;
+    transition:.6s;
+    animation:floatEnvelope 3s ease-in-out infinite;
+}
+
+/* Badan Amplop */
+
+.envelope-body{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(135deg,#FFE66D,#FFD02F);
+    border-radius:0 0 18px 18px;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+
+/* Tutup Amplop */
+
+.envelope-top{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:120px;
+    background:linear-gradient(135deg,#FFD83D,#F4B400);
+
+    clip-path:polygon(0 0,100% 0,50% 100%);
+    transform-origin:top;
+    transition:.8s;
+    z-index:5;
+}
+
+/* Surat */
+
+.letter-paper{
+
+    position:absolute;
+
+    left:50%;
+    bottom:10px;
+
+    transform:translateX(-50%);
+
+    width:270px;
+    height:170px;
+
+    border-radius:15px;
+
+    background:white;
+
+    color:#D99A00;
+
+    padding:25px;
+
+    transition:.8s;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+    z-index:2;
+
+}
+
+.letter-paper h2{
+
+    color:#D99A00;
+    margin-bottom:10px;
+
+}
+
+.letter-paper p{
+
+    color:#666;
+
+}
+
+/* Saat dibuka */
+
+.envelope.open .envelope-top{
+
+    transform:rotateX(180deg);
+
+}
+
+.envelope.open .letter-paper{
+
+    bottom:120px;
+
+}
+
+/* ==========================================
+   FLOAT
+========================================== */
+
+@keyframes floatEnvelope{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   LOTSO FLOAT
+========================================== */
+
+.lotso{
+
+    animation:lotsoFloat 4s ease-in-out infinite;
+
+}
+
+@keyframes lotsoFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   SPARKLE
+========================================== */
+
+.sparkles{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:2;
+
+}
+
+.sparkles::before,
+.sparkles::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:6px;
+    height:6px;
+
+    background:white;
+
+    border-radius:50%;
+
+    opacity:.8;
+
+    animation:sparkle 6s linear infinite;
+
+}
+
+.sparkles::before{
+
+    left:15%;
+    top:90%;
+
+}
+
+.sparkles::after{
+
+    right:20%;
+    top:100%;
+
+    animation-delay:3s;
+
+}
+
+@keyframes sparkle{
+
+    from{
+
+        transform:
+        translateY(0)
+        scale(0);
+
+        opacity:0;
+
+    }
+
+    30%{
+
+        opacity:1;
+
+        transform:
+        scale(1);
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        scale(0);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ==========================================
+   FLOAT HEART
+========================================== */
+
+.heart{
+
+    position:fixed;
+
+    bottom:-50px;
+
+    animation:heartUp linear forwards;
+
+    opacity:.7;
+
+    pointer-events:none;
+
+    z-index:2;
+
+}
+
+@keyframes heartUp{
+
+    from{
+
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        rotate(360deg);
+
+    }
+
+}
+
+/* ==========================================
+   PAGE TRANSITION
+========================================== */
+
+.page{
+
+    transition:
+    opacity .7s,
+    transform .7s;
+
+}
+
+.page.active{
+
+    animation:pageFade .7s;
+
+}
+
+@keyframes pageFade{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   LETTER SCROLL
+========================================== */
+
+.letter-scroll{
+
+    scroll-behavior:smooth;
+
+}
+
+.letter-scroll p{
+
+    margin-bottom:18px;
+
+}
+
+/* ==========================================
+   YELLOW SHADOW
+========================================== */
+
+button{
+
+    box-shadow:
+    0 15px 35px rgba(244,180,0,.35);
+
+}
+
+button:hover{
+
+    box-shadow:
+    0 20px 40px rgba(244,180,0,.5);
+
+}
+
+/* ==========================================
+   HAPPY END
+========================================== */
+
+.happy{
+
+    animation:
+
+    lotsoFloat 3s ease-in-out infinite,
+
+    glowYellow 2s ease-in-out infinite;
+
+}
+
+@keyframes glowYellow{
+
+    0%{
+
+        filter:
+
+        drop-shadow(0 0 0px #FFD83D);
+
+    }
+
+    50%{
+
+        filter:
+
+        drop-shadow(0 0 18px #FFD83D);
+
+    }
+
+    100%{
+
+        filter:
+
+        drop-shadow(0 0 0px #FFD83D);
+
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:480px){
+
+.envelope{
+
+    width:270px;
+    height:190px;
+
+}
+
+.letter-paper{
+
+    width:220px;
+    height:145px;
+
+    padding:18px;
+
+}
+
+.letter-paper h2{
+
+    font-size:20px;
+
+}
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 480px){
+
+    body{
+        overflow-x:hidden;
+    }
+
+    .page{
+        padding:16px;
+    }
+
+    /* CARD */
+    .welcome,
+    .letter{
+        width:100%;
+        max-width:330px;
+        padding:20px;
+        border-radius:24px;
+    }
+
+    /* LOTSO */
+    .lotso-big{
+        width:140px;
+        max-width:100%;
+        margin:0 auto 15px;
+    }
+
+    .lotso{
+        width:130px;
+        max-width:100%;
+        margin-bottom:18px;
+    }
+
+    /* JUDUL */
+    h1{
+        font-size:2.5rem;
+        line-height:1.1;
+        margin-bottom:12px;
+    }
+
+    h2{
+        font-size:1.4rem;
+        margin-bottom:10px;
+    }
+
+    /* PARAGRAF */
+    p{
+        max-width:100%;
+        font-size:14px;
+        line-height:1.8;
+    }
+
+    /* BUTTON */
+    button{
+        width:100%;
+        padding:14px;
+        font-size:15px;
+        margin-top:18px;
+    }
+
+    /* HEART METER */
+    .heart-meter{
+        width:100%;
+        max-width:300px;
+        margin-bottom:25px;
+    }
+
+    /* ENVELOPE */
+    .envelope{
+        width:260px;
+        height:180px;
+    }
+
+    .envelope-top{
+        height:95px;
+    }
+
+    .letter-paper{
+        width:210px;
+        height:135px;
+        padding:15px;
+        border-radius:14px;
+    }
+
+    .letter-paper h2{
+        font-size:18px;
+    }
+
+    .letter-paper p{
+        font-size:13px;
+    }
+
+    /* SURAT */
+    .letter{
+        max-height:75vh;
+    }
+
+    .letter-scroll{
+        font-size:14px;
+        line-height:1.8;
+    }
+
+}
+
+/* ==========================================
+   EXTRA SMALL DEVICE
+========================================== */
+
+@media screen and (max-width:360px){
+
+    .welcome,
+    .letter{
+        max-width:300px;
+        padding:18px;
+    }
+
+    .lotso-big{
+        width:120px;
+    }
+
+    .lotso{
+        width:115px;
+    }
+
+    h1{
+        font-size:2.2rem;
+    }
+
+    p{
+        font-size:13px;
+    }
+
+    .envelope{
+        width:230px;
+        height:165px;
+    }
+
+    .letter-paper{
+        width:185px;
+        height:120px;
+    }
+
+    button{
+        font-size:14px;
+        padding:12px;
+    }
+
+}
+
+/* ===========================
+   ENVELOPE PNG
+=========================== */
+
+.envelope-area{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-top:25px;
+
+}
+
+.envelope-img{
+
+    width:260px;
+
+    max-width:85%;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+    filter:
+    drop-shadow(0 15px 30px rgba(0,0,0,.18));
+
+}
+
+.envelope-img:hover{
+
+    transform:
+    scale(1.05);
+
+}
+
+.envelope-img:active{
+
+    transform:
+    scale(.95);
+
+}
+
+
+/* =========================
+LANDSCAPE PHOTO
+========================= */
+
+.landscape-frame {
+    width: 100%;
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 7px;
+    background: rgba(255,255,255,0.85);
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    overflow: hidden;
+}
+
+.landscape-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 13px;
+}
+
+.photo-caption {
+    display: block;
+    text-align: center;
+    padding: 10px 5px 5px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 19px;
+    color: #d66b91;
+}
+
+.memory-title {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 27px;
+    color: #d66b91;
+    margin: 15px 0 5px;
+}
+
+.memory-subtitle {
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.75;
+    margin-bottom: 15px;
+}
+
+.letter-divider {
+    text-align: center;
+    color: #e58aaa;
+    letter-spacing: 8px;
+    margin: 20px 0;
+}
+
+.final-message {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    color: #d66b91;
+    margin: 25px 0 15px;
+}
+
+.signature {
+    text-align: right;
+    font-family: 'Dancing Script', cursive;
+    font-size: 24px;
+    color: #d66b91;
+    margin-top: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .landscape-frame {
+        margin: 15px auto;
+        padding: 5px;
+        border-radius: 14px;
+    }
+
+    .landscape-photo {
+        aspect-ratio: 16 / 9;
+        border-radius: 10px;
+    }
+
+    .memory-title {
+        font-size: 24px;
+    }
+
+}
+
+
+/* =========================
+MEMORY SLIDES
+========================= */
+
+.memory-slide {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+    padding: 15px;
+    text-align: center;
+}
+
+.memory-slide h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 30px;
+    color: #d66b91;
+    margin: 15px 0;
+}
+
+/* PORTRAIT PHOTO */
+
+.portrait-frame {
+    width: 75%;
+    max-width: 280px;
+    margin: 20px auto;
+    padding: 7px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.portrait-frame img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+/* LANDSCAPE PHOTO */
+
+.landscape-frame {
+    width: 100%;
+    margin: 20px auto;
+    padding: 7px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.landscape-frame img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+/* CAPTION */
+
+.memory-caption {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #555;
+    margin: 20px auto;
+    max-width: 350px;
+}
+
+/* SWIPE GALLERY */
+
+.swipe-gallery {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 10px 3px 15px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.swipe-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+.swipe-item {
+    flex: 0 0 78%;
+    scroll-snap-align: center;
+    padding: 7px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.13);
+}
+
+.swipe-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+/* SWIPE TEXT */
+
+.swipe-hint {
+    font-size: 12px;
+    color: #f9f6f7;
+    margin-bottom: 10px;
+}
+
+.swipe-indicator {
+    font-size: 11px;
+    color: #fcf6f8cc;
+    margin: 5px 0 15px;
+    letter-spacing: 1px;
+}
+
+/* FINAL CAPTION */
+
+.final-caption {
+    font-family: 'Dancing Script', cursive;
+    font-size: 22px;
+    color: #eae7e8;
+}
+
+/* SIGNATURE */
+
+.final-signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: 25px;
+    color: #f4f0f1;
+    text-align: right;
+    margin: 20px 10px;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .memory-slide {
+        padding: 12px;
+    }
+
+    .memory-slide h2 {
+        font-size: 26px;
+    }
+
+    .portrait-frame {
+        width: 78%;
+    }
+
+    .swipe-item {
+        flex: 0 0 85%;
+    }
+
+    .memory-caption {
+        font-size: 12px;
+    }
+
+}
+
+
